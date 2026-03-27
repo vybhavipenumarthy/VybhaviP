@@ -1,4 +1,3 @@
-# vybhavipenumarthy
 
 # Vybhavi Penumarthy
 
